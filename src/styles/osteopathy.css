@@ -1,0 +1,249 @@
+/* Editorial osteopathy layout — extracted from includes/service-template.php */
+  #osteoEditorial section.ost-section {
+    padding: 64px 0;
+  }
+  #osteoEditorial section.ost-hero {
+    background: radial-gradient(circle at 50% 35%, #FFFFFF 0%, #FCFAF8 60%, #F5EAEA 100%);
+    border-bottom: 1px solid #E6DEDE;
+    padding: 66px 0 56px;
+  }
+  #osteoEditorial section.ost-white {
+    background-color: #FFFFFF;
+  }
+  #osteoEditorial section.ost-blush {
+    background-color: #F5EAEA;
+    border-top: 1px solid #E6DEDE;
+    border-bottom: 1px solid #E6DEDE;
+  }
+  #osteoEditorial section.ost-warm {
+    background-color: #FCFAF8;
+    border-top: 1px solid #E6DEDE;
+    border-bottom: 1px solid #E6DEDE;
+  }
+  #osteoEditorial section.ost-quote-band {
+    background-color: #341116;
+    color: #F5EAEA;
+    padding: 62px 0;
+    border-top: 1px solid rgba(199, 165, 109, 0.35);
+    border-bottom: 1px solid rgba(199, 165, 109, 0.35);
+  }
+  #osteoEditorial .ost-hero-inner {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  #osteoEditorial .ost-hero-inner h1 {
+    font-size: clamp(2rem, 3.8vw, 3rem);
+    line-height: 1.15;
+    color: #542B36;
+    margin: 8px 0 14px;
+  }
+  #osteoEditorial .ost-hero-intro {
+    font-size: 1.12rem;
+    line-height: 1.68;
+    color: #76565B;
+    margin: 0 auto 24px;
+    max-width: 680px;
+  }
+  #osteoEditorial .ost-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  #osteoEditorial .ost-hero-meta {
+    font-size: 13.5px;
+    color: #76565B;
+    margin: 0;
+  }
+  #osteoEditorial .ost-split {
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: 44px;
+    align-items: center;
+  }
+  #osteoEditorial .ost-split-reverse {
+    grid-template-columns: 0.95fr 1.05fr;
+  }
+  #osteoEditorial .ost-split-text h2,
+  #osteoEditorial .ost-section-head h2 {
+    font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+    line-height: 1.22;
+    color: #542B36;
+    margin: 6px 0 14px;
+  }
+  #osteoEditorial .ost-split-text p {
+    color: #76565B;
+    font-size: 1rem;
+    line-height: 1.72;
+    margin: 0 0 14px;
+  }
+  #osteoEditorial .ost-split-media img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    border: 1px solid #E6DEDE;
+    box-shadow: 0 10px 26px rgba(52, 17, 22, 0.08);
+    display: block;
+  }
+  #osteoEditorial .ost-check-list {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0;
+    display: grid;
+    gap: 12px;
+  }
+  #osteoEditorial .ost-check-list li {
+    position: relative;
+    padding: 13px 16px 13px 40px;
+    background: #FFFFFF;
+    border: 1px solid #E6DEDE;
+    border-radius: 10px;
+    color: #542B36;
+    line-height: 1.6;
+  }
+  #osteoEditorial .ost-check-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 15px;
+    top: 13px;
+    color: #902B46;
+    font-weight: 700;
+  }
+  #osteoEditorial .ost-check-list li strong {
+    display: block;
+    color: #542B36;
+    margin-bottom: 2px;
+  }
+  #osteoEditorial .ost-check-list li span {
+    color: #76565B;
+  }
+  #osteoEditorial .ost-section-head {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 34px;
+  }
+  #osteoEditorial .ost-section-head p {
+    color: #76565B;
+    line-height: 1.65;
+    margin: 0;
+  }
+  #osteoEditorial .ost-tech-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+  #osteoEditorial .ost-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+  #osteoEditorial .ost-card,
+  #osteoEditorial .ost-benefit-card {
+    background: #FFFFFF;
+    border: 1px solid #E6DEDE;
+    border-top: 3px solid #C7A56D;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-shadow: 0 4px 16px rgba(52, 17, 22, 0.05);
+  }
+  #osteoEditorial .ost-card-media img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    display: block;
+  }
+  #osteoEditorial .ost-card-body {
+    padding: 24px;
+    flex: 1;
+  }
+  #osteoEditorial .ost-card-num {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #902B46;
+    background: #F5EAEA;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  #osteoEditorial .ost-card h3,
+  #osteoEditorial .ost-benefit-card h3 {
+    color: #542B36;
+    font-size: 1.15rem;
+    margin: 0 0 8px;
+  }
+  #osteoEditorial .ost-card p,
+  #osteoEditorial .ost-benefit-card p {
+    color: #76565B;
+    line-height: 1.62;
+    margin: 0;
+  }
+  #osteoEditorial .ost-quote-wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  #osteoEditorial .ost-quote-wrap blockquote {
+    font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+    line-height: 1.5;
+    font-weight: 600;
+    font-style: italic;
+    color: #FFFFFF;
+    margin: 0;
+  }
+  #osteoEditorial .ost-quote-note {
+    margin: 14px 0 0;
+    font-size: 14px;
+    color: #C7A56D;
+    letter-spacing: 0.02em;
+  }
+  #osteoEditorial section.ost-cta-band {
+    background-color: #F5EAEA;
+    border-top: 1px solid #E6DEDE;
+    border-bottom: 1px solid rgba(199, 165, 109, 0.35);
+    padding: 58px 0;
+    text-align: center;
+  }
+  #osteoEditorial .ost-cta-band h2 {
+    color: #542B36;
+    margin: 8px 0 10px;
+  }
+  #osteoEditorial .ost-cta-band p {
+    color: #76565B;
+    max-width: 640px;
+    margin: 0 auto 22px;
+  }
+  #osteoEditorial .ost-cta-band .btn-wa-outline {
+    background: #FFFFFF;
+    border: 1.5px solid #1E8E3E;
+    color: #156A2E;
+  }
+  #osteoEditorial .ost-cta-band .btn-wa-outline:hover,
+  #osteoEditorial .ost-cta-band .btn-wa-outline:focus-visible {
+    background: #1E8E3E;
+    border-color: #1E8E3E;
+    color: #FFFFFF;
+  }
+  @media (max-width: 900px) {
+    #osteoEditorial .ost-split,
+    #osteoEditorial .ost-split-reverse,
+    #osteoEditorial .ost-tech-grid,
+    #osteoEditorial .ost-benefits-grid {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    #osteoEditorial section.ost-section,
+    #osteoEditorial section.ost-hero,
+    #osteoEditorial section.ost-quote-band,
+    #osteoEditorial section.ost-cta-band {
+      padding: 44px 0;
+    }
+  }

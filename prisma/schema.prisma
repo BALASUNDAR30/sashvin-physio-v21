@@ -1,0 +1,54 @@
+// Prisma schema — mirrors the original MySQL tables (database.sql).
+// @@map keeps the original table names, so you can point DATABASE_URL at the existing
+// MySQL database by switching `provider` to "mysql" (see README).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Admin {
+  id           Int      @id @default(autoincrement())
+  fullName     String   @map("full_name")
+  username     String   @unique
+  passwordHash String   @map("password_hash")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  @@map("admins")
+}
+
+model Appointment {
+  id             Int      @id @default(autoincrement())
+  patientName    String   @map("patient_name")
+  phone          String
+  service        String
+  conditionArea  String?  @map("condition_area")
+  preferredDate  String   @map("preferred_date") // YYYY-MM-DD (clinic local date)
+  preferredShift String   @map("preferred_shift")
+  notes          String?
+  status         String   @default("pending") // pending | confirmed | completed | cancelled
+  createdAt      DateTime @default(now()) @map("created_at")
+
+  @@index([status, createdAt])
+  @@index([preferredDate])
+  @@map("appointments")
+}
+
+model Enquiry {
+  id            Int      @id @default(autoincrement())
+  fullName      String   @map("full_name")
+  phone         String
+  email         String?
+  topic         String   @default("General Enquiry")
+  preferredDate String?  @map("preferred_date")
+  message       String
+  status        String   @default("new") // new | in_progress | resolved | closed
+  createdAt     DateTime @default(now()) @map("created_at")
+
+  @@index([status, createdAt])
+  @@map("enquiries")
+}
